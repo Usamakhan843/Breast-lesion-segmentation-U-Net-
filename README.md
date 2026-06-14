@@ -8,6 +8,8 @@ The expert masks are the teacher, not the product. Once trained, the model
 produces a lesion mask for a new image on its own, with no expert annotation
 required. Demonstrating that automatic capability is the goal of the pipeline.
 
+<img width="1408" height="768" alt="Image" src="https://github.com/user-attachments/assets/4c298f01-76a5-495f-b5a4-c0746dd3ff93" />
+
 ## What the pipeline does, step by step
 
 1. **Cleaning.** From the raw BUSI data, remove the images flagged as redundant
