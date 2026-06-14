@@ -54,25 +54,6 @@ required. Demonstrating that automatic capability is the goal of the pipeline.
 Everything except `pipeline.py` is an importable module; you do not run them by
 hand. All outputs are written to `output/` next to the code.
 
-## Setup
-
-```bash
-# PyTorch for RTX 5050 (Blackwell, sm_120) needs CUDA 12.8 wheels:
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
-pip install -r requirements.txt
-```
-
-## Run
-
-```bash
-python pipeline.py                        # full run: split -> train -> evaluate
-python pipeline.py --no-split --no-train  # re-evaluate using the saved checkpoint
-python pipeline.py --summary-only         # rebuild the summary from the saved CSV, no model
-```
-
-Outputs: `output/splits.csv`, `output/best_unet.pt`, `output/test_metrics.csv`,
-`output/test_summary.txt`.
-
 ## Key design choices
 
 **Full images, not lesion crops.** Segmentation trains on the full cleaned
