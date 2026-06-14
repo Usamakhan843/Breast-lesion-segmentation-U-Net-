@@ -57,9 +57,7 @@ hand. All outputs are written to `output/` next to the code.
 ## Key design choices
 
 **Full images, not lesion crops.** Segmentation trains on the full cleaned
-images. A separate cropped set (a tight box around the lesion) is not used here,
-because that box is derived from the ground-truth mask, which would leak the
-lesion location into the model and inflate the score.
+images. 
 
 **Deduplication and patient-level split.** BUSI contains duplicate images. They
 are removed during cleaning, and the split groups by CaseID, so the same image
